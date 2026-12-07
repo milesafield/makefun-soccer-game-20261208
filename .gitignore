@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+requirements.json
+out/
+node_modules/
+.DS_Store
